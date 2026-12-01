@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30 16:45",
+  "generated_at": "2026-12-01 23:40",
   "date_range": {
-    "start": "2026-09-01",
-    "end": "2026-11-30"
+    "start": "2026-09-02",
+    "end": "2026-12-01"
   },
   "institution": "Your Library",
-  "total_count": 141,
+  "total_count": 140,
   "items": [
     {
       "id": "26cb92db-5855-4288-b343-20e458b2582e",
@@ -3792,7 +3792,7 @@
           "material_type": ""
         }
       ],
-      "cover_url": null,
+      "cover_url": "https://books.google.com/books/content?id=xL6GEQAAQBAJ&printsec=frontcover&img=1&zoom=5",
       "placeholder_color": "#2a5e8c",
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.ef827816.a0f0.4c70.87ea.2879db859ad1&rft.oclc=1609551563&crl=f&prompt=none",
       "isbn": null,
@@ -5151,7 +5151,7 @@
           "material_type": ""
         }
       ],
-      "cover_url": "https://books.google.com/books/content?id=JgPNEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl",
+      "cover_url": "https://books.google.com/books/content?id=5gLNEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl",
       "placeholder_color": "#2a5e8c",
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.5a6291cc.0ce2.47d0.a8b9.d509dfdd1712&rft.oclc=1587619064&crl=f&prompt=none",
       "isbn": null,
@@ -5492,7 +5492,7 @@
           "material_type": ""
         }
       ],
-      "cover_url": "https://books.google.com/books/content?id=iSWm0QEACAAJ&printsec=frontcover&img=1&zoom=5",
+      "cover_url": "https://books.google.com/books/content?id=pIUIEgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl",
       "placeholder_color": "#2a5e8c",
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.9316de24.d961.4df1.8c2d.1e23941a911e&rft.isbn=1615610649&rft.oclc=1582424912&crl=f&prompt=none",
       "isbn": "1615610649",
@@ -5547,7 +5547,7 @@
           "material_type": ""
         }
       ],
-      "cover_url": null,
+      "cover_url": "https://books.google.com/books/content?id=HOSpEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl",
       "placeholder_color": "#2a5e8c",
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.d9cb023d.10a0.46fd.ad78.8db1908ecce3&rft.isbn=2025042582&rft.oclc=1559989165&crl=f&prompt=none",
       "isbn": "2025042582",
@@ -6906,62 +6906,6 @@
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.7d51b596.4884.40f8.8567.17f5716aee84&rft.isbn=2024044030&rft.oclc=1481474015&crl=f&prompt=none",
       "isbn": "2024044030",
       "oclc": "1481474015"
-    },
-    {
-      "id": "cc290d4f-79bd-4e9b-b54a-30e714e7ed70",
-      "instance_id": "2c2cf5e5-cad6-4d9f-871b-b8a6495cf7e7",
-      "title": "Places I've taken my body : essays / Molly McCully Brown.",
-      "author": "Brown, Molly McCully, 1991-",
-      "publisher": "Persea Books",
-      "year": "[2020]",
-      "receipt_date": "2026-09-01",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "American Literature",
-      "subjects": [
-        "Brown, Molly McCully, 1991---Travel",
-        "Brown, Molly McCully, 1991---Religion",
-        "Women poets, American--21st century--Biography",
-        "People with cerebral palsy--United States--Biography",
-        "Lone twins--United States--Psychology",
-        "Poétesses américaines--21e siècle--Biographies",
-        "Personnes atteintes d'infirmité motrice cérébrale--États-Unis--Biographies",
-        "Cerebral palsied",
-        "Religion",
-        "Travel",
-        "Women poets, American",
-        "United States",
-        "2000-2099",
-        "Biography",
-        "Essay",
-        "Autobiography",
-        "essays",
-        "autobiographies (literary works)",
-        "Biographies",
-        "Essays",
-        "Autobiographies",
-        "Essais"
-      ],
-      "call_number": "PS3602.R722354 P53 2020b",
-      "holdings": [
-        {
-          "call_number": "PS3602.R722354 P53 2020b",
-          "location": "Reserves",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "Available",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "30431003706851",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=bFaPEAAAQBAJ&printsec=frontcover&img=1&zoom=5",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.2c2cf5e5.cad6.4d9f.871b.b8a6495cf7e7&rft.isbn=2019044336&rft.oclc=1246623845&crl=f&prompt=none",
-      "isbn": "2019044336",
-      "oclc": "1246623845"
     },
     {
       "id": "ffed7350-af48-4377-9bb2-2547a211ce69",
