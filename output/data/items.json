@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03 04:48",
+  "generated_at": "2026-12-04 05:51",
   "date_range": {
-    "start": "2026-09-04",
-    "end": "2026-12-03"
+    "start": "2026-09-05",
+    "end": "2026-12-04"
   },
   "institution": "Your Library",
   "total_count": 124,
@@ -4064,7 +4064,7 @@
           "location_code": "",
           "library": "",
           "library_code": "",
-          "status": "Checked out",
+          "status": "Available",
           "due_date": "",
           "loan_type": "",
           "barcode": "30431003708899",
