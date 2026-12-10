@@ -1,12 +1,118 @@
 {
-  "generated_at": "2026-12-09 18:46",
+  "generated_at": "2026-12-10 20:44",
   "date_range": {
-    "start": "2026-09-10",
-    "end": "2026-12-09"
+    "start": "2026-09-11",
+    "end": "2026-12-10"
   },
   "institution": "Your Library",
-  "total_count": 154,
+  "total_count": 155,
   "items": [
+    {
+      "id": "ce79a041-345b-4dda-b98d-c1242f7ea855",
+      "instance_id": "dc7b2b7c-c6bb-4622-a0aa-015ad924e02d",
+      "title": "Aflame : learning from silence / Pico Iyer.",
+      "author": "Iyer, Pico",
+      "publisher": "Riverhead Books",
+      "year": "2025",
+      "receipt_date": "2026-12-10",
+      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
+      "type_label": "Book",
+      "subject_group": "Religions; Mythology",
+      "subjects": [
+        "Silence--Religious aspects",
+        "Spiritual retreats",
+        "Solitude",
+        "Insight",
+        "Monasteries",
+        "Silence--Aspect religieux",
+        "Retraites spirituelles",
+        "Solitude",
+        "Insight",
+        "retreats (health facilities)",
+        "RELIGION--Inspirational",
+        "RELIGION--Christian Living--Spiritual Growth",
+        "BODY, MIND & SPIRIT--Inspiration & Personal Growth",
+        "Silence--Religious aspects",
+        "Silence",
+        "Spiritual retreats",
+        "Solitude",
+        "Insight",
+        "Monasteries",
+        "Spiritual life"
+      ],
+      "call_number": "BL628.2 .I84 2025",
+      "holdings": [
+        {
+          "call_number": "BL628.2 .I84 2025",
+          "location": "Bookstacks",
+          "location_code": "",
+          "library": "",
+          "library_code": "",
+          "status": "In process",
+          "due_date": "",
+          "loan_type": "",
+          "barcode": "",
+          "material_type": ""
+        }
+      ],
+      "cover_url": "https://books.google.com/books/content?id=WxECEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl",
+      "placeholder_color": "#2a5e8c",
+      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.dc7b2b7c.c6bb.4622.a0aa.015ad924e02d&rft.isbn=2024000197&rft.oclc=1458998348&crl=f&prompt=none",
+      "isbn": "2024000197",
+      "oclc": "1458998348"
+    },
+    {
+      "id": "b2de62c0-f5c4-4f31-b51b-19c0c794895e",
+      "instance_id": "31f90248-451d-4631-9543-4e8229f9f16c",
+      "title": "Imagined greetings : poetic engagements with R.S. Thomas / David Lloyd (ed.).",
+      "author": "Lloyd, David T., 1954-",
+      "publisher": "Gwasg Carreg Gwalch",
+      "year": "2013",
+      "receipt_date": "2026-11-23",
+      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
+      "type_label": "Book",
+      "subject_group": "English Literature",
+      "subjects": [
+        "Thomas, R. S. (Ronald Stuart), 1913-2000--Poetry",
+        "English poetry--Welsh authors",
+        "Poésie anglaise--Auteurs gallois",
+        "Thomas, R. S. (Ronald Stuart), 1913-2000",
+        "English poetry--Welsh authors",
+        "Poetry"
+      ],
+      "call_number": "PR6039.H618 I43 2013",
+      "holdings": [
+        {
+          "call_number": "PR6039.H618 I43 2013",
+          "location": "Bookstacks",
+          "location_code": "",
+          "library": "",
+          "library_code": "",
+          "status": "In process",
+          "due_date": "",
+          "loan_type": "",
+          "barcode": "",
+          "material_type": ""
+        },
+        {
+          "call_number": "PR6039.H618 I43 2013",
+          "location": "Bookstacks",
+          "location_code": "",
+          "library": "",
+          "library_code": "",
+          "status": "In process",
+          "due_date": "",
+          "loan_type": "",
+          "barcode": "",
+          "material_type": ""
+        }
+      ],
+      "cover_url": "https://books.google.com/books/content?id=JRo2mwEACAAJ&printsec=frontcover&img=1&zoom=5",
+      "placeholder_color": "#2a5e8c",
+      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.31f90248.451d.4631.9543.4e8229f9f16c&rft.oclc=835968085&crl=f&prompt=none",
+      "isbn": null,
+      "oclc": "835968085"
+    },
     {
       "id": "60070377-8dd2-4922-98d0-e0953fe95ea5",
       "instance_id": "d3812aa3-f1aa-4ed6-8780-b08a6a35cc39",
@@ -2349,58 +2455,6 @@
       "oclc": "1587914798"
     },
     {
-      "id": "b2de62c0-f5c4-4f31-b51b-19c0c794895e",
-      "instance_id": "31f90248-451d-4631-9543-4e8229f9f16c",
-      "title": "Imagined greetings : poetic engagements with R.S. Thomas / David Lloyd (ed.).",
-      "author": "Lloyd, David T., 1954-",
-      "publisher": "Gwasg Carreg Gwalch",
-      "year": "2013",
-      "receipt_date": "2026-11-23",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "English Literature",
-      "subjects": [
-        "Thomas, R. S. (Ronald Stuart), 1913-2000--Poetry",
-        "English poetry--Welsh authors",
-        "Poésie anglaise--Auteurs gallois",
-        "Thomas, R. S. (Ronald Stuart), 1913-2000",
-        "English poetry--Welsh authors",
-        "Poetry"
-      ],
-      "call_number": "PR6039.H618 I43 2013",
-      "holdings": [
-        {
-          "call_number": "PR6039.H618 I43 2013",
-          "location": "Bookstacks",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "In process",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "",
-          "material_type": ""
-        },
-        {
-          "call_number": "PR6039.H618 I43 2013",
-          "location": "Bookstacks",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "In process",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=JRo2mwEACAAJ&printsec=frontcover&img=1&zoom=5",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.31f90248.451d.4631.9543.4e8229f9f16c&rft.oclc=835968085&crl=f&prompt=none",
-      "isbn": null,
-      "oclc": "835968085"
-    },
-    {
       "id": "c079de61-9204-4fd2-bf70-8777235bf16d",
       "instance_id": "1aa3fcb7-7ca5-4f72-8514-0a44bee10ff9",
       "title": "Goniometer",
@@ -4007,7 +4061,7 @@
           "location_code": "",
           "library": "",
           "library_code": "",
-          "status": "Available",
+          "status": "Checked out",
           "due_date": "",
           "loan_type": "",
           "barcode": "30431003710978",
@@ -7211,7 +7265,7 @@
           "location_code": "",
           "library": "",
           "library_code": "",
-          "status": "Checked out",
+          "status": "Available",
           "due_date": "",
           "loan_type": "",
           "barcode": "30431003706984",
