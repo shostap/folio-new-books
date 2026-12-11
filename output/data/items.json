@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10 20:44",
+  "generated_at": "2026-12-11 21:51",
   "date_range": {
-    "start": "2026-09-11",
-    "end": "2026-12-10"
+    "start": "2026-09-12",
+    "end": "2026-12-11"
   },
   "institution": "Your Library",
-  "total_count": 155,
+  "total_count": 152,
   "items": [
     {
       "id": "ce79a041-345b-4dda-b98d-c1242f7ea855",
@@ -1365,51 +1365,6 @@
       "oclc": "1406094586"
     },
     {
-      "id": "1f9be15e-83df-4f68-a288-fdc7856e70cd",
-      "instance_id": "0a4d5d96-2dee-48bc-8145-d17555cac99d",
-      "title": "Light and legacies : stories of Black girlhood and liberation / Janaka Bowman Lewis.",
-      "author": "Lewis, Janaka Bowman, 1981-",
-      "publisher": "The University of South Carolina Press",
-      "year": "[2023]",
-      "receipt_date": "2026-11-30",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "American Literature",
-      "subjects": [
-        "African American teenage girls in literature",
-        "American literature--20th century--History and criticism",
-        "American literature--21st century--History and criticism",
-        "Adolescentes noires américaines dans la littérature",
-        "Littérature américaine--20e siècle--Histoire et critique",
-        "Littérature américaine--21e siècle--Histoire et critique",
-        "African American children in literature",
-        "African American teenage girls in literature",
-        "American literature",
-        "1900-2099",
-        "Criticism, interpretation, etc"
-      ],
-      "call_number": "PS173.B53 L49 2023",
-      "holdings": [
-        {
-          "call_number": "PS173.B53 L49 2023",
-          "location": "Bookstacks",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "In process",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=_zSCzwEACAAJ&printsec=frontcover&img=1&zoom=5",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.0a4d5d96.2dee.48bc.8145.d17555cac99d&rft.oclc=1378170440&crl=f&prompt=none",
-      "isbn": null,
-      "oclc": "1378170440"
-    },
-    {
       "id": "fd03786f-94cc-441c-bdc1-233e7b4bb531",
       "instance_id": "afbf6389-69bc-4fa9-93cc-f5d47bdfb7e4",
       "title": "Civil War letters : from home, camp and battlefield / edited by Bob Blaisdell.",
@@ -1459,6 +1414,51 @@
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.afbf6389.69bc.4fa9.93cc.f5d47bdfb7e4&rft.isbn=2011029400&rft.oclc=721884790&crl=f&prompt=none",
       "isbn": "2011029400",
       "oclc": "721884790"
+    },
+    {
+      "id": "1f9be15e-83df-4f68-a288-fdc7856e70cd",
+      "instance_id": "0a4d5d96-2dee-48bc-8145-d17555cac99d",
+      "title": "Light and legacies : stories of Black girlhood and liberation / Janaka Bowman Lewis.",
+      "author": "Lewis, Janaka Bowman, 1981-",
+      "publisher": "The University of South Carolina Press",
+      "year": "[2023]",
+      "receipt_date": "2026-11-30",
+      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
+      "type_label": "Book",
+      "subject_group": "American Literature",
+      "subjects": [
+        "African American teenage girls in literature",
+        "American literature--20th century--History and criticism",
+        "American literature--21st century--History and criticism",
+        "Adolescentes noires américaines dans la littérature",
+        "Littérature américaine--20e siècle--Histoire et critique",
+        "Littérature américaine--21e siècle--Histoire et critique",
+        "African American children in literature",
+        "African American teenage girls in literature",
+        "American literature",
+        "1900-2099",
+        "Criticism, interpretation, etc"
+      ],
+      "call_number": "PS173.B53 L49 2023",
+      "holdings": [
+        {
+          "call_number": "PS173.B53 L49 2023",
+          "location": "Bookstacks",
+          "location_code": "",
+          "library": "",
+          "library_code": "",
+          "status": "In process",
+          "due_date": "",
+          "loan_type": "",
+          "barcode": "",
+          "material_type": ""
+        }
+      ],
+      "cover_url": "https://books.google.com/books/content?id=_zSCzwEACAAJ&printsec=frontcover&img=1&zoom=5",
+      "placeholder_color": "#2a5e8c",
+      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.0a4d5d96.2dee.48bc.8145.d17555cac99d&rft.oclc=1378170440&crl=f&prompt=none",
+      "isbn": null,
+      "oclc": "1378170440"
     },
     {
       "id": "4bc6c212-4aa9-4934-91ba-1af9587bcdf2",
@@ -6469,7 +6469,7 @@
           "location_code": "",
           "library": "",
           "library_code": "",
-          "status": "Checked out",
+          "status": "Available",
           "due_date": "",
           "loan_type": "",
           "barcode": "30431003708709",
@@ -7485,71 +7485,6 @@
       "oclc": "1419683384"
     },
     {
-      "id": "73aec2ca-2839-4bef-8a6d-fb24a67abf0f",
-      "instance_id": "7d25a3e3-67ab-4f2c-af62-102d927de1d3",
-      "title": "House of earth and blood : a Crescent City novel / Sarah J. Maas.",
-      "author": "Maas, Sarah J.",
-      "publisher": "Bloomsbury Publishing",
-      "year": "2020",
-      "receipt_date": "2026-09-11",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "American Literature",
-      "subjects": [
-        "Murder--Fiction",
-        "Demonology--Fiction",
-        "Fairies--Fiction",
-        "Angels--Fiction",
-        "Demonology--Fiction",
-        "Angels--Fiction",
-        "Meurtre--Romans, nouvelles, etc",
-        "Démonologie--Romans, nouvelles, etc",
-        "Fées--Romans, nouvelles, etc",
-        "Anges--Romans, nouvelles, etc",
-        "FICTION--Fantasy--Action & Adventure",
-        "FICTION--Fantasy--Epic",
-        "FICTION--Fantasy--Romantic",
-        "FICTION--Fantasy--Urban Life",
-        "FICTION--Romance--Paranormal",
-        "FICTION--Science Fiction--Action & Adventure",
-        "FICTION--Science Fiction--Apocalyptic & Post-Apocalyptic",
-        "Angels",
-        "Demonology",
-        "Fairies",
-        "Murder",
-        "Magic--Fiction",
-        "Homicide--Fiction",
-        "Demonology--Fiction",
-        "Love stories",
-        "Fictional Work",
-        "Fantasy fiction",
-        "Romance fiction",
-        "Novels",
-        "Fiction",
-        "Romans"
-      ],
-      "call_number": "PS3613.A175 H68 2020",
-      "holdings": [
-        {
-          "call_number": "PS3613.A175 H68 2020",
-          "location": "On Display",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "Checked out",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "30431003706711",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=X_haEAAAQBAJ&printsec=frontcover&img=1&zoom=5",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.7d25a3e3.67ab.4f2c.af62.102d927de1d3&rft.isbn=2019050990&rft.oclc=1127069125&crl=f&prompt=none",
-      "isbn": "2019050990",
-      "oclc": "1127069125"
-    },
-    {
       "id": "5450de25-2367-418c-902e-44269404af5e",
       "instance_id": "b46c3b9f-7d2a-4803-a40b-06d11de1d537",
       "title": "A voice of her own : the story of Phillis Wheatley, slave poet / Kathryn Lasky ; illustrated by Paul Lee.",
@@ -7652,92 +7587,6 @@
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.6f4e266c.ed37.4458.8633.8f6d71c41742&rft.isbn=9780198927174&crl=f&prompt=none",
       "isbn": "9780198927174",
       "oclc": null
-    },
-    {
-      "id": "393efcac-0f32-4f30-a7bf-49cd3310eb52",
-      "instance_id": "8e2796c7-cd0e-4434-a9a3-e6d7caaf7c93",
-      "title": "Leadership roles and management functions in nursing : theory and application / Carol J. Huston, RN, MSN, DPA, FAAN.",
-      "author": "Huston, Carol Jorgensen",
-      "publisher": "Wolters Kluwer",
-      "year": "[2027]",
-      "receipt_date": "2026-09-11",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "Nursing",
-      "subjects": [
-        "Nursing services--Administration",
-        "Leadership",
-        "Nurse administrators",
-        "Nursing, Supervisory",
-        "Leadership",
-        "Nurse Administrators",
-        "Nursing--organization & administration",
-        "Services infirmiers--Administration",
-        "Leadership",
-        "Infirmières en chef",
-        "leadership",
-        "Leadership",
-        "Nursing services--Administration"
-      ],
-      "call_number": "WY 105 H972L 2027",
-      "holdings": [
-        {
-          "call_number": "WY 105 H972L 2027",
-          "location": "Reserves",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "Available",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "30431003706968",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=ev6K0QEACAAJ&printsec=frontcover&img=1&zoom=5",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.8e2796c7.cd0e.4434.a9a3.e6d7caaf7c93&rft.isbn=1532832728&rft.oclc=1532834663&crl=f&prompt=none",
-      "isbn": "1532832728",
-      "oclc": "1532834663"
-    },
-    {
-      "id": "d61cbbb2-c8cd-44f9-bad5-cd9bdcb8fa34",
-      "instance_id": "c3d92ad8-1608-4785-a7ad-2e28416fcfe9",
-      "title": "Bienvenue au Québec : guide de survie, 15 situations du quotidien pour réussir vos premiers jours / Le Crayon d'Amine.",
-      "author": "Crayon d'Amine",
-      "publisher": "[Le Crayon d'Amine]",
-      "year": "[2026]",
-      "receipt_date": "2026-09-11",
-      "type_uuid": "",
-      "type_label": "Other",
-      "subject_group": "Romance Languages",
-      "subjects": [
-        "French language--Conversation and phrase books",
-        "Québec (Province)--Handbooks, manuals, etc",
-        "Québec (Province)--Description and travel--Handbooks, manuals, etc",
-        "Québec",
-        "Handbooks and manuals"
-      ],
-      "call_number": "PC2121 .C73 2026",
-      "holdings": [
-        {
-          "call_number": "PC2121 .C73 2026",
-          "location": "Bookstacks: Oversize",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "Available",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "30431003708634",
-          "material_type": ""
-        }
-      ],
-      "cover_url": null,
-      "placeholder_color": "#3a6b50",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.c3d92ad8.1608.4785.a7ad.2e28416fcfe9&rft.oclc=1616671140&crl=f&prompt=none",
-      "isbn": null,
-      "oclc": "1616671140"
     }
   ]
 }
