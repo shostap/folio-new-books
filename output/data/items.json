@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13 19:50",
+  "generated_at": "2026-12-14 22:14",
   "date_range": {
-    "start": "2026-09-14",
-    "end": "2026-12-13"
+    "start": "2026-09-15",
+    "end": "2026-12-14"
   },
   "institution": "Your Library",
-  "total_count": 152,
+  "total_count": 150,
   "items": [
     {
       "id": "ce79a041-345b-4dda-b98d-c1242f7ea855",
@@ -1365,6 +1365,51 @@
       "oclc": "1406094586"
     },
     {
+      "id": "1f9be15e-83df-4f68-a288-fdc7856e70cd",
+      "instance_id": "0a4d5d96-2dee-48bc-8145-d17555cac99d",
+      "title": "Light and legacies : stories of Black girlhood and liberation / Janaka Bowman Lewis.",
+      "author": "Lewis, Janaka Bowman, 1981-",
+      "publisher": "The University of South Carolina Press",
+      "year": "[2023]",
+      "receipt_date": "2026-11-30",
+      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
+      "type_label": "Book",
+      "subject_group": "American Literature",
+      "subjects": [
+        "African American teenage girls in literature",
+        "American literature--20th century--History and criticism",
+        "American literature--21st century--History and criticism",
+        "Adolescentes noires américaines dans la littérature",
+        "Littérature américaine--20e siècle--Histoire et critique",
+        "Littérature américaine--21e siècle--Histoire et critique",
+        "African American children in literature",
+        "African American teenage girls in literature",
+        "American literature",
+        "1900-2099",
+        "Criticism, interpretation, etc"
+      ],
+      "call_number": "PS173.B53 L49 2023",
+      "holdings": [
+        {
+          "call_number": "PS173.B53 L49 2023",
+          "location": "Bookstacks",
+          "location_code": "",
+          "library": "",
+          "library_code": "",
+          "status": "In process",
+          "due_date": "",
+          "loan_type": "",
+          "barcode": "",
+          "material_type": ""
+        }
+      ],
+      "cover_url": "https://books.google.com/books/content?id=_zSCzwEACAAJ&printsec=frontcover&img=1&zoom=5",
+      "placeholder_color": "#2a5e8c",
+      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.0a4d5d96.2dee.48bc.8145.d17555cac99d&rft.oclc=1378170440&crl=f&prompt=none",
+      "isbn": null,
+      "oclc": "1378170440"
+    },
+    {
       "id": "fd03786f-94cc-441c-bdc1-233e7b4bb531",
       "instance_id": "afbf6389-69bc-4fa9-93cc-f5d47bdfb7e4",
       "title": "Civil War letters : from home, camp and battlefield / edited by Bob Blaisdell.",
@@ -1414,51 +1459,6 @@
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.afbf6389.69bc.4fa9.93cc.f5d47bdfb7e4&rft.isbn=2011029400&rft.oclc=721884790&crl=f&prompt=none",
       "isbn": "2011029400",
       "oclc": "721884790"
-    },
-    {
-      "id": "1f9be15e-83df-4f68-a288-fdc7856e70cd",
-      "instance_id": "0a4d5d96-2dee-48bc-8145-d17555cac99d",
-      "title": "Light and legacies : stories of Black girlhood and liberation / Janaka Bowman Lewis.",
-      "author": "Lewis, Janaka Bowman, 1981-",
-      "publisher": "The University of South Carolina Press",
-      "year": "[2023]",
-      "receipt_date": "2026-11-30",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "American Literature",
-      "subjects": [
-        "African American teenage girls in literature",
-        "American literature--20th century--History and criticism",
-        "American literature--21st century--History and criticism",
-        "Adolescentes noires américaines dans la littérature",
-        "Littérature américaine--20e siècle--Histoire et critique",
-        "Littérature américaine--21e siècle--Histoire et critique",
-        "African American children in literature",
-        "African American teenage girls in literature",
-        "American literature",
-        "1900-2099",
-        "Criticism, interpretation, etc"
-      ],
-      "call_number": "PS173.B53 L49 2023",
-      "holdings": [
-        {
-          "call_number": "PS173.B53 L49 2023",
-          "location": "Bookstacks",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "In process",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=_zSCzwEACAAJ&printsec=frontcover&img=1&zoom=5",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.0a4d5d96.2dee.48bc.8145.d17555cac99d&rft.oclc=1378170440&crl=f&prompt=none",
-      "isbn": null,
-      "oclc": "1378170440"
     },
     {
       "id": "4bc6c212-4aa9-4934-91ba-1af9587bcdf2",
@@ -5192,52 +5192,6 @@
       "oclc": "1181993102"
     },
     {
-      "id": "065ccff0-e166-4c67-a8a9-9493f90920b7",
-      "instance_id": "408f4059-de96-4677-a7b9-35881a18a1e5",
-      "title": "Companion to the contemporary Irish novel / edited by Kathleen P. Costello-Sullivan, Derek Hand, and Neil Murphy.",
-      "author": "Costello-Sullivan, Kathleen",
-      "publisher": "Syracuse University Press",
-      "year": "2026",
-      "receipt_date": "2026-10-06",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "English Literature",
-      "subjects": [
-        "English fiction--Irish authors--History and criticism",
-        "English fiction--20th century--History and criticism",
-        "English fiction--21st century--History and criticism",
-        "Roman anglais--Auteurs irlandais--Histoire et critique",
-        "Roman anglais--20e siècle--Histoire et critique",
-        "Roman anglais--21e siècle--Histoire et critique",
-        "English fiction",
-        "English fiction--Irish authors",
-        "1900-2099",
-        "Criticism, interpretation, etc",
-        "Literary criticism",
-        "Critiques littéraires"
-      ],
-      "call_number": "PR8803 .C64 2026",
-      "holdings": [
-        {
-          "call_number": "PR8803 .C64 2026",
-          "location": "Bookstacks",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "In process",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "",
-          "material_type": ""
-        }
-      ],
-      "cover_url": null,
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.408f4059.de96.4677.a7b9.35881a18a1e5&rft.isbn=2025042733&rft.oclc=1537964107&crl=f&prompt=none",
-      "isbn": "2025042733",
-      "oclc": "1537964107"
-    },
-    {
       "id": "6467dd63-042b-4af5-9643-45a8004a6692",
       "instance_id": "8c5f4e78-6b33-4a14-8512-9a7da0ff8195",
       "title": "The elements of Marie Curie : how the glow of radium lit a path for women in science / Dava Sobel.",
@@ -5292,6 +5246,52 @@
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.8c5f4e78.6b33.4a14.8512.9a7da0ff8195&rft.isbn=2024024606&rft.oclc=1424600459&crl=f&prompt=none",
       "isbn": "2024024606",
       "oclc": "1424600459"
+    },
+    {
+      "id": "065ccff0-e166-4c67-a8a9-9493f90920b7",
+      "instance_id": "408f4059-de96-4677-a7b9-35881a18a1e5",
+      "title": "Companion to the contemporary Irish novel / edited by Kathleen P. Costello-Sullivan, Derek Hand, and Neil Murphy.",
+      "author": "Costello-Sullivan, Kathleen",
+      "publisher": "Syracuse University Press",
+      "year": "2026",
+      "receipt_date": "2026-10-06",
+      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
+      "type_label": "Book",
+      "subject_group": "English Literature",
+      "subjects": [
+        "English fiction--Irish authors--History and criticism",
+        "English fiction--20th century--History and criticism",
+        "English fiction--21st century--History and criticism",
+        "Roman anglais--Auteurs irlandais--Histoire et critique",
+        "Roman anglais--20e siècle--Histoire et critique",
+        "Roman anglais--21e siècle--Histoire et critique",
+        "English fiction",
+        "English fiction--Irish authors",
+        "1900-2099",
+        "Criticism, interpretation, etc",
+        "Literary criticism",
+        "Critiques littéraires"
+      ],
+      "call_number": "PR8803 .C64 2026",
+      "holdings": [
+        {
+          "call_number": "PR8803 .C64 2026",
+          "location": "Bookstacks",
+          "location_code": "",
+          "library": "",
+          "library_code": "",
+          "status": "In process",
+          "due_date": "",
+          "loan_type": "",
+          "barcode": "",
+          "material_type": ""
+        }
+      ],
+      "cover_url": null,
+      "placeholder_color": "#2a5e8c",
+      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.408f4059.de96.4677.a7b9.35881a18a1e5&rft.isbn=2025042733&rft.oclc=1537964107&crl=f&prompt=none",
+      "isbn": "2025042733",
+      "oclc": "1537964107"
     },
     {
       "id": "14567bc9-4864-45ab-9c6f-5d14e0654a82",
@@ -5549,7 +5549,7 @@
           "material_type": ""
         }
       ],
-      "cover_url": null,
+      "cover_url": "https://books.google.com/books/content?id=lua8EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl",
       "placeholder_color": "#2a5e8c",
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.9d307540.a137.45d2.b1f1.62a5a96e001a&rft.isbn=2025048110&rft.oclc=1572336154&crl=f&prompt=none",
       "isbn": "2025048110",
@@ -6317,7 +6317,7 @@
       "holdings": [
         {
           "call_number": "PN1993.15 .S8354 2024",
-          "location": "New Book Shelf",
+          "location": "Videorecording",
           "location_code": "",
           "library": "",
           "library_code": "",
@@ -6876,7 +6876,7 @@
           "material_type": ""
         }
       ],
-      "cover_url": "https://books.google.com/books/content?id=5gLNEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl",
+      "cover_url": "https://books.google.com/books/content?id=JgPNEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl",
       "placeholder_color": "#2a5e8c",
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.5a6291cc.0ce2.47d0.a8b9.d509dfdd1712&rft.oclc=1587619064&crl=f&prompt=none",
       "isbn": null,
@@ -7160,7 +7160,7 @@
           "material_type": ""
         }
       ],
-      "cover_url": "https://books.google.com/books/content?id=TfVp0AEACAAJ&printsec=frontcover&img=1&zoom=5",
+      "cover_url": "https://books.google.com/books/content?id=tUasEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl",
       "placeholder_color": "#2a5e8c",
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.96144b28.6a29.4b61.b9fc.41f87e562432&rft.isbn=2023938065&rft.oclc=1395578283&crl=f&prompt=none",
       "isbn": "2023938065",
@@ -7441,50 +7441,6 @@
       "oclc": "1578159190"
     },
     {
-      "id": "c69037b6-047f-469c-87e1-90c5f6c28b98",
-      "instance_id": "8515afe5-f988-4320-9c45-38058246d556",
-      "title": "Neuroscience-informed counseling : brain-based clinical approaches / edited by Thomas A. Field, Laura K. Jones, and Lori A. Russell-Chapin.",
-      "author": "Field, Thomas A.",
-      "publisher": "American Counseling Association",
-      "year": "[2024]",
-      "receipt_date": "2026-09-14",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "Psychology; Parapsychology",
-      "subjects": [
-        "Counseling psychology",
-        "Brain",
-        "Neurophysiology",
-        "Psychologie du counseling",
-        "Cerveau",
-        "Neurophysiologie",
-        "brains",
-        "Brain",
-        "Counseling psychology",
-        "Neurophysiology"
-      ],
-      "call_number": "BF636.6 .N487 2024",
-      "holdings": [
-        {
-          "call_number": "BF636.6 .N487 2024",
-          "location": "Reserves",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "Available",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "30431003706745",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=GE-P0AEACAAJ&printsec=frontcover&img=1&zoom=5",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.8515afe5.f988.4320.9c45.38058246d556&rft.isbn=2023042589&rft.oclc=1419683384&crl=f&prompt=none",
-      "isbn": "2023042589",
-      "oclc": "1419683384"
-    },
-    {
       "id": "5450de25-2367-418c-902e-44269404af5e",
       "instance_id": "b46c3b9f-7d2a-4803-a40b-06d11de1d537",
       "title": "A voice of her own : the story of Phillis Wheatley, slave poet / Kathryn Lasky ; illustrated by Paul Lee.",
@@ -7554,39 +7510,6 @@
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.b46c3b9f.7d2a.4803.a40b.06d11de1d537&rft.isbn=2001047139&rft.oclc=47831362&crl=f&prompt=none",
       "isbn": "2001047139",
       "oclc": "47831362"
-    },
-    {
-      "id": "b4a4fee2-7b99-4a3f-a842-2bf9904e1d61",
-      "instance_id": "6f4e266c-ed37-4458-8633-8f6d71c41742",
-      "title": "AFRICANA PHILOSOPHY FROM ANCIENT EGYPT TO THE NINETEENTH CENTURY: A HISTORY OF PHILOSOPHY WITHOUT AN",
-      "author": "ADAMSON, PETER, 1972-",
-      "publisher": "OXFORD UNIV PRESS UK",
-      "year": "2025",
-      "receipt_date": "2026-09-14",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "Other",
-      "subjects": [],
-      "call_number": "Bookstacks",
-      "holdings": [
-        {
-          "call_number": "Bookstacks",
-          "location": "Bookstacks",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "In process",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=uFTY0AEACAAJ&printsec=frontcover&img=1&zoom=5",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.6f4e266c.ed37.4458.8633.8f6d71c41742&rft.isbn=9780198927174&crl=f&prompt=none",
-      "isbn": "9780198927174",
-      "oclc": null
     }
   ]
 }
