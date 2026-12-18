@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17 11:33",
+  "generated_at": "2026-12-18 11:05",
   "date_range": {
-    "start": "2026-09-18",
-    "end": "2026-12-17"
+    "start": "2026-09-19",
+    "end": "2026-12-18"
   },
   "institution": "Your Library",
-  "total_count": 158,
+  "total_count": 156,
   "items": [
     {
       "id": "723b8d18-d2c0-46ee-bdd0-732feea1b625",
@@ -4818,7 +4818,7 @@
           "material_type": ""
         }
       ],
-      "cover_url": null,
+      "cover_url": "https://books.google.com/books/content?id=WJn8EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl",
       "placeholder_color": "#2a5e8c",
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.0b6b7ffa.550c.4209.827e.0e80e69cdb00&rft.isbn=2026026760&rft.oclc=1583372630&crl=f&prompt=none",
       "isbn": "2026026760",
@@ -5426,7 +5426,7 @@
           "material_type": ""
         }
       ],
-      "cover_url": null,
+      "cover_url": "https://books.google.com/books/content?id=ryGlEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl",
       "placeholder_color": "#2a5e8c",
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.6cebfd91.45ad.471b.adb6.f399591a0059&rft.isbn=2026004009&rft.oclc=1586514764&crl=f&prompt=none",
       "isbn": "2026004009",
@@ -5942,52 +5942,6 @@
       "oclc": "1181993102"
     },
     {
-      "id": "065ccff0-e166-4c67-a8a9-9493f90920b7",
-      "instance_id": "408f4059-de96-4677-a7b9-35881a18a1e5",
-      "title": "Companion to the contemporary Irish novel / edited by Kathleen P. Costello-Sullivan, Derek Hand, and Neil Murphy.",
-      "author": "Costello-Sullivan, Kathleen",
-      "publisher": "Syracuse University Press",
-      "year": "2026",
-      "receipt_date": "2026-10-06",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "English Literature",
-      "subjects": [
-        "English fiction--Irish authors--History and criticism",
-        "English fiction--20th century--History and criticism",
-        "English fiction--21st century--History and criticism",
-        "Roman anglais--Auteurs irlandais--Histoire et critique",
-        "Roman anglais--20e siècle--Histoire et critique",
-        "Roman anglais--21e siècle--Histoire et critique",
-        "English fiction",
-        "English fiction--Irish authors",
-        "1900-2099",
-        "Criticism, interpretation, etc",
-        "Literary criticism",
-        "Critiques littéraires"
-      ],
-      "call_number": "PR8803 .C64 2026",
-      "holdings": [
-        {
-          "call_number": "PR8803 .C64 2026",
-          "location": "Bookstacks",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "In process",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "",
-          "material_type": ""
-        }
-      ],
-      "cover_url": null,
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.408f4059.de96.4677.a7b9.35881a18a1e5&rft.isbn=2025042733&rft.oclc=1537964107&crl=f&prompt=none",
-      "isbn": "2025042733",
-      "oclc": "1537964107"
-    },
-    {
       "id": "6467dd63-042b-4af5-9643-45a8004a6692",
       "instance_id": "8c5f4e78-6b33-4a14-8512-9a7da0ff8195",
       "title": "The elements of Marie Curie : how the glow of radium lit a path for women in science / Dava Sobel.",
@@ -6042,6 +5996,52 @@
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.8c5f4e78.6b33.4a14.8512.9a7da0ff8195&rft.isbn=2024024606&rft.oclc=1424600459&crl=f&prompt=none",
       "isbn": "2024024606",
       "oclc": "1424600459"
+    },
+    {
+      "id": "065ccff0-e166-4c67-a8a9-9493f90920b7",
+      "instance_id": "408f4059-de96-4677-a7b9-35881a18a1e5",
+      "title": "Companion to the contemporary Irish novel / edited by Kathleen P. Costello-Sullivan, Derek Hand, and Neil Murphy.",
+      "author": "Costello-Sullivan, Kathleen",
+      "publisher": "Syracuse University Press",
+      "year": "2026",
+      "receipt_date": "2026-10-06",
+      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
+      "type_label": "Book",
+      "subject_group": "English Literature",
+      "subjects": [
+        "English fiction--Irish authors--History and criticism",
+        "English fiction--20th century--History and criticism",
+        "English fiction--21st century--History and criticism",
+        "Roman anglais--Auteurs irlandais--Histoire et critique",
+        "Roman anglais--20e siècle--Histoire et critique",
+        "Roman anglais--21e siècle--Histoire et critique",
+        "English fiction",
+        "English fiction--Irish authors",
+        "1900-2099",
+        "Criticism, interpretation, etc",
+        "Literary criticism",
+        "Critiques littéraires"
+      ],
+      "call_number": "PR8803 .C64 2026",
+      "holdings": [
+        {
+          "call_number": "PR8803 .C64 2026",
+          "location": "Bookstacks",
+          "location_code": "",
+          "library": "",
+          "library_code": "",
+          "status": "In process",
+          "due_date": "",
+          "loan_type": "",
+          "barcode": "",
+          "material_type": ""
+        }
+      ],
+      "cover_url": null,
+      "placeholder_color": "#2a5e8c",
+      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.408f4059.de96.4677.a7b9.35881a18a1e5&rft.isbn=2025042733&rft.oclc=1537964107&crl=f&prompt=none",
+      "isbn": "2025042733",
+      "oclc": "1537964107"
     },
     {
       "id": "14567bc9-4864-45ab-9c6f-5d14e0654a82",
@@ -7764,115 +7764,6 @@
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.18ea01bf.c4fb.41b8.b101.a2ae413bc5b2&rft.isbn=1068760966&rft.oclc=1538486001&crl=f&prompt=none",
       "isbn": "1068760966",
       "oclc": "1538486001"
-    },
-    {
-      "id": "dec9c0d9-d136-46ed-974e-edb8f6205803",
-      "instance_id": "f1e9c022-bab9-4e9d-b431-34b9c85bbfac",
-      "title": "Google Gemini for Dummies / Bonaventura Di Bello.",
-      "author": "Di Bello, Bonaventura",
-      "publisher": "For Dummies",
-      "year": "2026",
-      "receipt_date": "2026-09-18",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "Mathematics; Computer Science",
-      "subjects": [
-        "Artificial intelligence--Computer programs",
-        "Chatbots",
-        "Generative programming (Computer science)",
-        "Natural language processing (Computer science)",
-        "COMPUTERS / Artificial Intelligence / Generative AI",
-        "COMPUTERS / Artificial Intelligence / Expert Systems",
-        "COMPUTERS / Artificial Intelligence / Natural Language Processing"
-      ],
-      "call_number": "QA76.76.C52 D53 2026",
-      "holdings": [
-        {
-          "call_number": "QA76.76.C52 D53 2026",
-          "location": "Bookstacks",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "In process",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=_W_iEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.f1e9c022.bab9.4e9d.b431.34b9c85bbfac&rft.isbn=1572354192&rft.oclc=1578117115&crl=f&prompt=none",
-      "isbn": "1572354192",
-      "oclc": "1578117115"
-    },
-    {
-      "id": "500f6e41-826e-4d90-8a05-06e1411e2e43",
-      "instance_id": "96144b28-6a29-4b61-b9fc-41f87e562432",
-      "title": "I wasn't supposed to be here : finding my voice, finding my people, finding my way / Jonathan Conyers with Lori L. Tharps.",
-      "author": "Conyers, Jonathan, 1994-",
-      "publisher": "Legacy Lit",
-      "year": "2023",
-      "receipt_date": "2026-09-18",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "Social Welfare; Criminology",
-      "subjects": [
-        "Conyers, Jonathan, 1994---Childhood and youth",
-        "Homeless children--United States--Biography",
-        "Poor children--United States--Biography",
-        "Children of drug addicts--United States--Biography",
-        "African American children--Education",
-        "Enfants sans-abri--États-Unis--Biographies",
-        "Enfants pauvres--États-Unis--Biographies",
-        "Enfants de toxicomanes--États-Unis--Biographies",
-        "Enfants noirs américains--Éducation",
-        "FAMILY & RELATIONSHIPS / Abuse / Child Abuse",
-        "African American children--Education",
-        "Childhood and youth of a person",
-        "Children of drug addicts",
-        "Homeless children",
-        "Poor children",
-        "United States",
-        "Homeless persons--Biography",
-        "Poor--Biography",
-        "Children of drug addicts--Biography",
-        "autobiographies (literary genre)",
-        "Autobiographies",
-        "Biographies"
-      ],
-      "call_number": "HV4505 .C667 2023",
-      "holdings": [
-        {
-          "call_number": "HV4505 .C667 2023",
-          "location": "Reserves",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "Available",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "30431003706679",
-          "material_type": ""
-        },
-        {
-          "call_number": "HV4505 .C667 2023",
-          "location": "Bookstacks",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "Available",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "30431003706687",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=tUasEAAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.96144b28.6a29.4b61.b9fc.41f87e562432&rft.isbn=2023938065&rft.oclc=1395578283&crl=f&prompt=none",
-      "isbn": "2023938065",
-      "oclc": "1395578283"
     }
   ]
 }
