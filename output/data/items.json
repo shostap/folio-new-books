@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20 10:42",
+  "generated_at": "2026-12-21 12:50",
   "date_range": {
-    "start": "2026-09-21",
-    "end": "2026-12-20"
+    "start": "2026-09-22",
+    "end": "2026-12-21"
   },
   "institution": "Your Library",
-  "total_count": 156,
+  "total_count": 155,
   "items": [
     {
       "id": "723b8d18-d2c0-46ee-bdd0-732feea1b625",
@@ -2115,6 +2115,51 @@
       "oclc": "1406094586"
     },
     {
+      "id": "1f9be15e-83df-4f68-a288-fdc7856e70cd",
+      "instance_id": "0a4d5d96-2dee-48bc-8145-d17555cac99d",
+      "title": "Light and legacies : stories of Black girlhood and liberation / Janaka Bowman Lewis.",
+      "author": "Lewis, Janaka Bowman, 1981-",
+      "publisher": "The University of South Carolina Press",
+      "year": "[2023]",
+      "receipt_date": "2026-11-30",
+      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
+      "type_label": "Book",
+      "subject_group": "American Literature",
+      "subjects": [
+        "African American teenage girls in literature",
+        "American literature--20th century--History and criticism",
+        "American literature--21st century--History and criticism",
+        "Adolescentes noires américaines dans la littérature",
+        "Littérature américaine--20e siècle--Histoire et critique",
+        "Littérature américaine--21e siècle--Histoire et critique",
+        "African American children in literature",
+        "African American teenage girls in literature",
+        "American literature",
+        "1900-2099",
+        "Criticism, interpretation, etc"
+      ],
+      "call_number": "PS173.B53 L49 2023",
+      "holdings": [
+        {
+          "call_number": "PS173.B53 L49 2023",
+          "location": "Bookstacks",
+          "location_code": "",
+          "library": "",
+          "library_code": "",
+          "status": "In process",
+          "due_date": "",
+          "loan_type": "",
+          "barcode": "",
+          "material_type": ""
+        }
+      ],
+      "cover_url": "https://books.google.com/books/content?id=_zSCzwEACAAJ&printsec=frontcover&img=1&zoom=5",
+      "placeholder_color": "#2a5e8c",
+      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.0a4d5d96.2dee.48bc.8145.d17555cac99d&rft.oclc=1378170440&crl=f&prompt=none",
+      "isbn": null,
+      "oclc": "1378170440"
+    },
+    {
       "id": "fd03786f-94cc-441c-bdc1-233e7b4bb531",
       "instance_id": "afbf6389-69bc-4fa9-93cc-f5d47bdfb7e4",
       "title": "Civil War letters : from home, camp and battlefield / edited by Bob Blaisdell.",
@@ -2164,51 +2209,6 @@
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.afbf6389.69bc.4fa9.93cc.f5d47bdfb7e4&rft.isbn=2011029400&rft.oclc=721884790&crl=f&prompt=none",
       "isbn": "2011029400",
       "oclc": "721884790"
-    },
-    {
-      "id": "1f9be15e-83df-4f68-a288-fdc7856e70cd",
-      "instance_id": "0a4d5d96-2dee-48bc-8145-d17555cac99d",
-      "title": "Light and legacies : stories of Black girlhood and liberation / Janaka Bowman Lewis.",
-      "author": "Lewis, Janaka Bowman, 1981-",
-      "publisher": "The University of South Carolina Press",
-      "year": "[2023]",
-      "receipt_date": "2026-11-30",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "American Literature",
-      "subjects": [
-        "African American teenage girls in literature",
-        "American literature--20th century--History and criticism",
-        "American literature--21st century--History and criticism",
-        "Adolescentes noires américaines dans la littérature",
-        "Littérature américaine--20e siècle--Histoire et critique",
-        "Littérature américaine--21e siècle--Histoire et critique",
-        "African American children in literature",
-        "African American teenage girls in literature",
-        "American literature",
-        "1900-2099",
-        "Criticism, interpretation, etc"
-      ],
-      "call_number": "PS173.B53 L49 2023",
-      "holdings": [
-        {
-          "call_number": "PS173.B53 L49 2023",
-          "location": "Bookstacks",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "In process",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=_zSCzwEACAAJ&printsec=frontcover&img=1&zoom=5",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.0a4d5d96.2dee.48bc.8145.d17555cac99d&rft.oclc=1378170440&crl=f&prompt=none",
-      "isbn": null,
-      "oclc": "1378170440"
     },
     {
       "id": "4bc6c212-4aa9-4934-91ba-1af9587bcdf2",
@@ -5942,6 +5942,52 @@
       "oclc": "1181993102"
     },
     {
+      "id": "065ccff0-e166-4c67-a8a9-9493f90920b7",
+      "instance_id": "408f4059-de96-4677-a7b9-35881a18a1e5",
+      "title": "Companion to the contemporary Irish novel / edited by Kathleen P. Costello-Sullivan, Derek Hand, and Neil Murphy.",
+      "author": "Costello-Sullivan, Kathleen",
+      "publisher": "Syracuse University Press",
+      "year": "2026",
+      "receipt_date": "2026-10-06",
+      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
+      "type_label": "Book",
+      "subject_group": "English Literature",
+      "subjects": [
+        "English fiction--Irish authors--History and criticism",
+        "English fiction--20th century--History and criticism",
+        "English fiction--21st century--History and criticism",
+        "Roman anglais--Auteurs irlandais--Histoire et critique",
+        "Roman anglais--20e siècle--Histoire et critique",
+        "Roman anglais--21e siècle--Histoire et critique",
+        "English fiction",
+        "English fiction--Irish authors",
+        "1900-2099",
+        "Criticism, interpretation, etc",
+        "Literary criticism",
+        "Critiques littéraires"
+      ],
+      "call_number": "PR8803 .C64 2026",
+      "holdings": [
+        {
+          "call_number": "PR8803 .C64 2026",
+          "location": "Bookstacks",
+          "location_code": "",
+          "library": "",
+          "library_code": "",
+          "status": "In process",
+          "due_date": "",
+          "loan_type": "",
+          "barcode": "",
+          "material_type": ""
+        }
+      ],
+      "cover_url": null,
+      "placeholder_color": "#2a5e8c",
+      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.408f4059.de96.4677.a7b9.35881a18a1e5&rft.isbn=2025042733&rft.oclc=1537964107&crl=f&prompt=none",
+      "isbn": "2025042733",
+      "oclc": "1537964107"
+    },
+    {
       "id": "6467dd63-042b-4af5-9643-45a8004a6692",
       "instance_id": "8c5f4e78-6b33-4a14-8512-9a7da0ff8195",
       "title": "The elements of Marie Curie : how the glow of radium lit a path for women in science / Dava Sobel.",
@@ -5996,52 +6042,6 @@
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.8c5f4e78.6b33.4a14.8512.9a7da0ff8195&rft.isbn=2024024606&rft.oclc=1424600459&crl=f&prompt=none",
       "isbn": "2024024606",
       "oclc": "1424600459"
-    },
-    {
-      "id": "065ccff0-e166-4c67-a8a9-9493f90920b7",
-      "instance_id": "408f4059-de96-4677-a7b9-35881a18a1e5",
-      "title": "Companion to the contemporary Irish novel / edited by Kathleen P. Costello-Sullivan, Derek Hand, and Neil Murphy.",
-      "author": "Costello-Sullivan, Kathleen",
-      "publisher": "Syracuse University Press",
-      "year": "2026",
-      "receipt_date": "2026-10-06",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "English Literature",
-      "subjects": [
-        "English fiction--Irish authors--History and criticism",
-        "English fiction--20th century--History and criticism",
-        "English fiction--21st century--History and criticism",
-        "Roman anglais--Auteurs irlandais--Histoire et critique",
-        "Roman anglais--20e siècle--Histoire et critique",
-        "Roman anglais--21e siècle--Histoire et critique",
-        "English fiction",
-        "English fiction--Irish authors",
-        "1900-2099",
-        "Criticism, interpretation, etc",
-        "Literary criticism",
-        "Critiques littéraires"
-      ],
-      "call_number": "PR8803 .C64 2026",
-      "holdings": [
-        {
-          "call_number": "PR8803 .C64 2026",
-          "location": "Bookstacks",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "In process",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "",
-          "material_type": ""
-        }
-      ],
-      "cover_url": null,
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.408f4059.de96.4677.a7b9.35881a18a1e5&rft.isbn=2025042733&rft.oclc=1537964107&crl=f&prompt=none",
-      "isbn": "2025042733",
-      "oclc": "1537964107"
     },
     {
       "id": "14567bc9-4864-45ab-9c6f-5d14e0654a82",
@@ -7538,55 +7538,6 @@
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.c63d593b.f724.495c.a047.2bf5f95e45f3&rft.isbn=1613535027&rft.oclc=1609191646&crl=f&prompt=none",
       "isbn": "1613535027",
       "oclc": "1609191646"
-    },
-    {
-      "id": "9b2c7479-7fbb-4636-81d8-0f47dac41ac6",
-      "instance_id": "10ee82c5-be00-57e3-a784-90759b080fac",
-      "title": "Care for creation : a franciscan spirituality of the earth / Ilia Delio, Keith Douglass Warner, Pamela Wood ; foreword by Denis Edwards.",
-      "author": "Delio, Ilia",
-      "publisher": "St. Anthony Messenger Press",
-      "year": "©2007",
-      "receipt_date": "2026-09-21",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "Doctrinal Theology",
-      "subjects": [
-        "Nature--Religious aspects--Christianity",
-        "Human ecology--Religious aspects--Christianity",
-        "Creation",
-        "Franciscans",
-        "Spirituality--Catholic Church",
-        "Nature--Aspect religieux--Christianisme",
-        "Écologie humaine--Aspect religieux--Christianisme",
-        "Création",
-        "Spiritualité--Église catholique",
-        "creating (artistic activity)",
-        "Franciscans",
-        "Creation",
-        "Human ecology--Religious aspects--Christianity",
-        "Nature--Religious aspects--Christianity",
-        "Spirituality--Catholic Church"
-      ],
-      "call_number": "BT695.5 .D3785 2007",
-      "holdings": [
-        {
-          "call_number": "BT695.5 .D3785 2007",
-          "location": "Bookstacks",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "Available",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "30431003706950",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=HycjJAAACAAJ&printsec=frontcover&img=1&zoom=5",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.10ee82c5.be00.57e3.a784.90759b080fac&rft.isbn=2007048883&rft.oclc=183608372&crl=f&prompt=none",
-      "isbn": "2007048883",
-      "oclc": "183608372"
     },
     {
       "id": "a5e19e16-98e5-488a-85e8-81e20c52d3e4",
