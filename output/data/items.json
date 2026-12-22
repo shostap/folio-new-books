@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21 12:50",
+  "generated_at": "2026-12-22 12:32",
   "date_range": {
-    "start": "2026-09-22",
-    "end": "2026-12-21"
+    "start": "2026-09-23",
+    "end": "2026-12-22"
   },
   "institution": "Your Library",
-  "total_count": 155,
+  "total_count": 152,
   "items": [
     {
       "id": "723b8d18-d2c0-46ee-bdd0-732feea1b625",
@@ -5942,52 +5942,6 @@
       "oclc": "1181993102"
     },
     {
-      "id": "065ccff0-e166-4c67-a8a9-9493f90920b7",
-      "instance_id": "408f4059-de96-4677-a7b9-35881a18a1e5",
-      "title": "Companion to the contemporary Irish novel / edited by Kathleen P. Costello-Sullivan, Derek Hand, and Neil Murphy.",
-      "author": "Costello-Sullivan, Kathleen",
-      "publisher": "Syracuse University Press",
-      "year": "2026",
-      "receipt_date": "2026-10-06",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "English Literature",
-      "subjects": [
-        "English fiction--Irish authors--History and criticism",
-        "English fiction--20th century--History and criticism",
-        "English fiction--21st century--History and criticism",
-        "Roman anglais--Auteurs irlandais--Histoire et critique",
-        "Roman anglais--20e siècle--Histoire et critique",
-        "Roman anglais--21e siècle--Histoire et critique",
-        "English fiction",
-        "English fiction--Irish authors",
-        "1900-2099",
-        "Criticism, interpretation, etc",
-        "Literary criticism",
-        "Critiques littéraires"
-      ],
-      "call_number": "PR8803 .C64 2026",
-      "holdings": [
-        {
-          "call_number": "PR8803 .C64 2026",
-          "location": "Bookstacks",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "In process",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "",
-          "material_type": ""
-        }
-      ],
-      "cover_url": null,
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.408f4059.de96.4677.a7b9.35881a18a1e5&rft.isbn=2025042733&rft.oclc=1537964107&crl=f&prompt=none",
-      "isbn": "2025042733",
-      "oclc": "1537964107"
-    },
-    {
       "id": "6467dd63-042b-4af5-9643-45a8004a6692",
       "instance_id": "8c5f4e78-6b33-4a14-8512-9a7da0ff8195",
       "title": "The elements of Marie Curie : how the glow of radium lit a path for women in science / Dava Sobel.",
@@ -6042,6 +5996,52 @@
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.8c5f4e78.6b33.4a14.8512.9a7da0ff8195&rft.isbn=2024024606&rft.oclc=1424600459&crl=f&prompt=none",
       "isbn": "2024024606",
       "oclc": "1424600459"
+    },
+    {
+      "id": "065ccff0-e166-4c67-a8a9-9493f90920b7",
+      "instance_id": "408f4059-de96-4677-a7b9-35881a18a1e5",
+      "title": "Companion to the contemporary Irish novel / edited by Kathleen P. Costello-Sullivan, Derek Hand, and Neil Murphy.",
+      "author": "Costello-Sullivan, Kathleen",
+      "publisher": "Syracuse University Press",
+      "year": "2026",
+      "receipt_date": "2026-10-06",
+      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
+      "type_label": "Book",
+      "subject_group": "English Literature",
+      "subjects": [
+        "English fiction--Irish authors--History and criticism",
+        "English fiction--20th century--History and criticism",
+        "English fiction--21st century--History and criticism",
+        "Roman anglais--Auteurs irlandais--Histoire et critique",
+        "Roman anglais--20e siècle--Histoire et critique",
+        "Roman anglais--21e siècle--Histoire et critique",
+        "English fiction",
+        "English fiction--Irish authors",
+        "1900-2099",
+        "Criticism, interpretation, etc",
+        "Literary criticism",
+        "Critiques littéraires"
+      ],
+      "call_number": "PR8803 .C64 2026",
+      "holdings": [
+        {
+          "call_number": "PR8803 .C64 2026",
+          "location": "Bookstacks",
+          "location_code": "",
+          "library": "",
+          "library_code": "",
+          "status": "In process",
+          "due_date": "",
+          "loan_type": "",
+          "barcode": "",
+          "material_type": ""
+        }
+      ],
+      "cover_url": null,
+      "placeholder_color": "#2a5e8c",
+      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.408f4059.de96.4677.a7b9.35881a18a1e5&rft.isbn=2025042733&rft.oclc=1537964107&crl=f&prompt=none",
+      "isbn": "2025042733",
+      "oclc": "1537964107"
     },
     {
       "id": "14567bc9-4864-45ab-9c6f-5d14e0654a82",
@@ -7582,139 +7582,6 @@
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.5a6291cc.0ce2.47d0.a8b9.d509dfdd1712&rft.oclc=1587619064&crl=f&prompt=none",
       "isbn": null,
       "oclc": "1587619064"
-    },
-    {
-      "id": "15c24142-169e-476f-84be-b6432c5edafc",
-      "instance_id": "6a124c46-b39d-5856-be16-8610cdcb3db9",
-      "title": "Possessing the secret of joy / Alice Walker.",
-      "author": "Walker, Alice, 1944-",
-      "publisher": "Harcourt Brace Jovanovich",
-      "year": "c1992",
-      "receipt_date": "2026-09-22",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "American Literature",
-      "subjects": [
-        "African American women--Fiction"
-      ],
-      "call_number": "PS3573.A425 P67 1992",
-      "holdings": [
-        {
-          "call_number": "PS3573.A425 P67 1992",
-          "location": "Bookstacks",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "Available",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "30431001872176",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=Wvyg0lWa7GcC&printsec=frontcover&img=1&zoom=5&edge=curl",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.6a124c46.b39d.5856.be16.8610cdcb3db9&rft.oclc=25373376&crl=f&prompt=none",
-      "isbn": null,
-      "oclc": "25373376"
-    },
-    {
-      "id": "9e68a2b3-8ce5-4e4b-994b-c384e2e60f0a",
-      "instance_id": "737e60eb-1acf-5611-b316-b262ca24a8fc",
-      "title": "The color purple / Alice Walker ; foreword by Kiese Laymon.",
-      "author": "Walker, Alice, 1944-",
-      "publisher": "Penguin Books, an imprint of Penguin Random House LLC",
-      "year": "2022",
-      "receipt_date": "2026-09-22",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "American Literature",
-      "subjects": [
-        "African American women--Fiction",
-        "Adult child sexual abuse victims--Fiction",
-        "Abused wives--Fiction",
-        "Sisters--Fiction",
-        "Southern States--Fiction",
-        "African Americans",
-        "Black or African American",
-        "Child Abuse, Sexual",
-        "Noires américaines--Romans, nouvelles, etc",
-        "Enfants victimes d'abus sexuels devenus adultes--Romans, nouvelles, etc",
-        "Femmes victimes de violence--Romans, nouvelles, etc",
-        "Sœurs--Romans, nouvelles, etc",
-        "États-Unis (Sud)--Romans, nouvelles, etc",
-        "Noirs américains",
-        "African American",
-        "Abused wives",
-        "Adult child sexual abuse victims",
-        "African American women",
-        "Sisters",
-        "Southern States",
-        "Sexual violence",
-        "African American women--Fiction",
-        "Adult child sexual abuse victims--Fiction",
-        "Abused women--Fiction",
-        "Sisters--Fiction",
-        "Southern States--Fiction",
-        "Bildungsromans",
-        "Domestic fiction",
-        "Epistolary fiction",
-        "Fiction",
-        "Pictorial cloth bindings"
-      ],
-      "call_number": "PS3573.A425 C6 2022",
-      "holdings": [
-        {
-          "call_number": "PS3573.A425 C6 2022",
-          "location": "On Display",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "Available",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "30431003708642",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=Yln1sgEACAAJ&printsec=frontcover&img=1&zoom=5",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.737e60eb.1acf.5611.b316.b262ca24a8fc&rft.isbn=2021053571&rft.oclc=1260190602&crl=f&prompt=none",
-      "isbn": "2021053571",
-      "oclc": "1260190602"
-    },
-    {
-      "id": "573ac4ae-1278-40e2-b95f-181b51d09ce2",
-      "instance_id": "18ea01bf-c4fb-41b8-b101-a2ae413bc5b2",
-      "title": "Thinkbait : the definitive guide to reclaiming human creativity in the age of ai.",
-      "author": "Peter, Zsike",
-      "publisher": "Youreneur Press",
-      "year": "2025",
-      "receipt_date": "2026-09-22",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "Other",
-      "subjects": [],
-      "call_number": "",
-      "holdings": [
-        {
-          "call_number": "",
-          "location": "Bookstacks",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "In process",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=VhuZ0QEACAAJ&printsec=frontcover&img=1&zoom=5",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.18ea01bf.c4fb.41b8.b101.a2ae413bc5b2&rft.isbn=1068760966&rft.oclc=1538486001&crl=f&prompt=none",
-      "isbn": "1068760966",
-      "oclc": "1538486001"
     }
   ]
 }
