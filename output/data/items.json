@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23 12:07",
+  "generated_at": "2026-12-24 12:16",
   "date_range": {
-    "start": "2026-09-24",
-    "end": "2026-12-23"
+    "start": "2026-09-25",
+    "end": "2026-12-24"
   },
   "institution": "Your Library",
-  "total_count": 152,
+  "total_count": 151,
   "items": [
     {
       "id": "723b8d18-d2c0-46ee-bdd0-732feea1b625",
@@ -7538,50 +7538,6 @@
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.c63d593b.f724.495c.a047.2bf5f95e45f3&rft.isbn=1613535027&rft.oclc=1609191646&crl=f&prompt=none",
       "isbn": "1613535027",
       "oclc": "1609191646"
-    },
-    {
-      "id": "a5e19e16-98e5-488a-85e8-81e20c52d3e4",
-      "instance_id": "5a6291cc-0ce2-47d0-a8b9-d509dfdd1712",
-      "title": "Hollywood, ending / John Green",
-      "author": "Green, John, 1977-",
-      "publisher": "Dutton Books, an imprint of Penguin Random House",
-      "year": "2026",
-      "receipt_date": "2026-09-24",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "American Literature",
-      "subjects": [
-        "Warhol, Andy, 1928-1987--Fiction",
-        "Motion picture actors and actresses--Fiction",
-        "Man-woman relationships--Fiction",
-        "Life change events--Fiction",
-        "Biographical films--Fiction",
-        "Hollywood (Los Angeles, Calif.)--Fiction",
-        "Films biographiques--Romans, nouvelles, etc",
-        "Romance fiction",
-        "Novels",
-        "Romans"
-      ],
-      "call_number": "PS3607.R432928 H65 2026",
-      "holdings": [
-        {
-          "call_number": "PS3607.R432928 H65 2026",
-          "location": "On Display",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "Available",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "30431003707180",
-          "material_type": ""
-        }
-      ],
-      "cover_url": "https://books.google.com/books/content?id=JgPNEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl",
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.5a6291cc.0ce2.47d0.a8b9.d509dfdd1712&rft.oclc=1587619064&crl=f&prompt=none",
-      "isbn": null,
-      "oclc": "1587619064"
     }
   ]
 }
