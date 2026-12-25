@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24 12:16",
+  "generated_at": "2026-12-25 12:01",
   "date_range": {
-    "start": "2026-09-25",
-    "end": "2026-12-24"
+    "start": "2026-09-26",
+    "end": "2026-12-25"
   },
   "institution": "Your Library",
-  "total_count": 151,
+  "total_count": 149,
   "items": [
     {
       "id": "723b8d18-d2c0-46ee-bdd0-732feea1b625",
@@ -7443,101 +7443,6 @@
       "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.99678118.be70.4a7d.b2e4.bd1e6d41855c&rft.isbn=1584639743&rft.oclc=1584641025&crl=f&prompt=none",
       "isbn": "1584639743",
       "oclc": "1584641025"
-    },
-    {
-      "id": "672f9074-58eb-4519-b946-642d5eacad95",
-      "instance_id": "c44468e4-ad10-4c66-b347-12d7b9960ba5",
-      "title": "The uncertainty playbook : 14 strategies for work success in a chaotic world / Geoffrey Tumlin and Cindi Baldi.",
-      "author": "Tumlin, Geoffrey",
-      "publisher": "Egghead Press",
-      "year": "2025",
-      "receipt_date": "2026-09-25",
-      "type_uuid": "985f2a63-0c7f-4654-8b06-dc66f88a5b62",
-      "type_label": "Book",
-      "subject_group": "Industries; Land Use; Labor",
-      "subjects": [
-        "Organizational effectiveness",
-        "Leadership",
-        "Strategic planning",
-        "Communication in management",
-        "Efficacité organisationnelle",
-        "Leadership",
-        "Planification stratégique",
-        "Communication en gestion",
-        "Communication in management",
-        "Leadership",
-        "Organizational effectiveness",
-        "Strategic planning"
-      ],
-      "call_number": "HD58.9 .T86 2025",
-      "holdings": [
-        {
-          "call_number": "HD58.9 .T86 2025",
-          "location": "Reserves",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "Available",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "30431003707131",
-          "material_type": ""
-        }
-      ],
-      "cover_url": null,
-      "placeholder_color": "#2a5e8c",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.c44468e4.ad10.4c66.b347.12d7b9960ba5&rft.isbn=9798992775006&rft.oclc=1523286098&crl=f&prompt=none",
-      "isbn": "9798992775006",
-      "oclc": "1523286098"
-    },
-    {
-      "id": "9f5e80bd-7a77-4a59-afd7-815413e37504",
-      "instance_id": "c63d593b-f724-495c-a047-2bf5f95e45f3",
-      "title": "Young Washington / directed by Jon Erwin ; written by Diederik Hoogstraten & Tom Provost and Jon Erwin ; produced by Jon Erwin, Chip Diggins ; producers, Kristy Choo, Adam Abel, Kris Kimlin ; Angel Studios, Wonder Project, 2521 Entertainment present ; a Wonder Project, Red 56 production ; in association with 10 Ton Productions, Provident Films and Wild Atlantic Pictures.",
-      "author": "Erwin, Jonathan D.",
-      "publisher": "Angel Studios",
-      "year": "[2026]",
-      "receipt_date": "2026-09-25",
-      "type_uuid": "ebc581d6-40da-402e-8f3d-dcfdf335f20e",
-      "type_label": "Video disc",
-      "subject_group": "Literature (General); Drama; Journalism",
-      "subjects": [
-        "Washington, George, 1732-1799--Drama",
-        "United States--History--French and Indian War, 1754-1763--Drama",
-        "United States--18th century--Drama",
-        "Foreign language films--Portuguese language",
-        "Foreign language films--Spanish language",
-        "Historical films",
-        "Biographical films",
-        "War films",
-        "Feature films",
-        "Fiction films",
-        "Video recordings for hard of hearing people",
-        "Video recordings for people with visual disabilities",
-        "Films de fiction",
-        "Films historiques",
-        "Films biographiques"
-      ],
-      "call_number": "PN1993.15 .Y92 2026",
-      "holdings": [
-        {
-          "call_number": "PN1993.15 .Y92 2026",
-          "location": "Reserves",
-          "location_code": "",
-          "library": "",
-          "library_code": "",
-          "status": "Available",
-          "due_date": "",
-          "loan_type": "",
-          "barcode": "30431003708659",
-          "material_type": ""
-        }
-      ],
-      "cover_url": null,
-      "placeholder_color": "#8a4040",
-      "eds_url": "https://openurl.ebsco.com/c/tsd3v2/openurl?sid=ebsco:plink&id=ebsco:cat10692a:lmc.oai.edge.lemoyne.folio.ebsco.com.fs00001267.c63d593b.f724.495c.a047.2bf5f95e45f3&rft.isbn=1613535027&rft.oclc=1609191646&crl=f&prompt=none",
-      "isbn": "1613535027",
-      "oclc": "1609191646"
     }
   ]
 }
